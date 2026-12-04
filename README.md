@@ -6,7 +6,7 @@ Me interesa tanto el código como la comunidad alrededor de él: no solo constru
 
 ## Mi emprendimiento: Automa
 
-<a href="https://automadigital.cl"><img src="https://automadigital.cl/imagen-compartir.jpg" alt="Automa: automatizamos tu pyme para que gaste menos y avance más rápido. Con la foto de Victoria Molina Copier."></a>
+<a href="https://automadigital.cl"><img src="https://automadigital.cl/imagen-compartir.jpg" width="480" alt="Automa: automatizamos tu pyme para que gaste menos y avance más rápido. Con la foto de Victoria Molina Copier."></a>
 
 En [Automa](https://automadigital.cl) ayudamos a pymes en Chile a ahorrar tiempo y plata, sin tecnicismos. Trabajas directo conmigo, del diagnóstico a la entrega.
 
@@ -14,6 +14,22 @@ En [Automa](https://automadigital.cl) ayudamos a pymes en Chile a ahorrar tiempo
 - ☁️ **Servidores que cuestan menos:** revisamos cuánto pagas en servicios digitales para que pagues solo lo que usas
 - 🔒 **Datos de clientes y seguridad:** qué datos guardas, dónde y con qué permiso, pensando en la nueva ley de datos personales
 - 🩺 **Diagnóstico gratis de 30 minutos** y propuesta con precio cerrado en [automadigital.cl](https://automadigital.cl)
+
+## Mi producto: BarberíaGO (en lanzamiento)
+
+<a href="https://barberiago.cl"><img src="https://barberiago.cl/imagen-compartir.jpg" width="480" alt="BarberíaGO: reserva tu corte en línea, sin llamadas ni esperas. Un celular muestra la reserva de una hora, con avisos de reserva confirmada, recordatorio enviado y caja del día."></a>
+
+[BarberíaGO](https://barberiago.cl) es una app para barberías de Temuco, Santiago y Puerto Montt: reservas en línea, agenda del equipo, ficha de cada cliente y la caja del día, desde el celular.
+
+La diseñé y construí de punta a punta, y la opero yo:
+
+- 🔐 **Sin contraseñas:** se entra con huella o Face ID (passkeys).
+- 🇨🇱 **Datos en Chile:** alojada en Google Cloud, región Santiago, con respaldos y restauración probada.
+- 📱 **App instalable** con avisos al celular, mapa de barberías y reservas que nunca se cruzan.
+- 🧾 **Privacidad desde el diseño:** términos y política de privacidad propios, y permisos explícitos para las notas y fotos de cada cliente.
+- 🛠️ **Stack:** React Router, TypeScript, Node.js, PostgreSQL, Tailwind CSS, Google Cloud y Cloudflare.
+
+¿Tienes una barbería? Escríbeme desde [barberiago.cl](https://barberiago.cl).
 
 ## Caso destacado
 
